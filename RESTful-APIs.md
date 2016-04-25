@@ -1,0 +1,87 @@
+POST /login
+-----------------
+>Description: login
+
+Request Body
+
+```
+{
+  "email":"",
+  "password":"123"
+}
+```
+Response
+
+```
+{
+  "result":true/false,
+  "data":12,      // if result is true, return userid; 
+  "err":"ERR_USER_NOT_EXISTS"    //if result is false, return ERR_PASSWORD_WRONG or ERR_CREDENTIAL_NOT_VALID
+}
+```
+
+GET /user
+------------
+>Description: return user name,avatar,,gender
+
+Response
+```
+{
+  "result":list of users and their basic information
+  "data":[{"name": "Amy",
+           "gender":"female",
+           "avatar":"avatar_1"
+           "description":"Eat,pray,love"
+           "publishedSecret":45
+           "followers":200,
+           "following":230,
+           "createdAt":"March-20-2015"},
+          {"name":"Mang",
+           "gender":"male",
+           "avatar":"avatar_10"
+           "description":"LOL"
+           "publishedSecret":30,
+           "followers":300,
+           "following":320,
+           "createdAt":"April-24-2014"}]
+}
+```
+
+GET /user/:userId
+--------------
+>Description: If the userId is user himself, it will return all the relevant information, otherwise return basic info.
+
+Response
+```
+{
+  "result": true/false
+  "data":{"name":"Amy",        // if the userId is the user itself
+          "gender":"female",
+          "avatar":"avatar_1",
+          "birthday":"03-10-1991",
+          "publishedSecret":45,
+          "description":"Eat,pray,love"
+          "createdAt":"March-20-2015",
+          "updatedAt":"April-24-2016",
+          "loggedAt":"April-23-2016",
+          "followers":200,
+          "following":230} 
+ 
+          {"name":"Amy",       // if the userId is not user itself
+           "gender":"female",
+           "avatar":"avatar_1"
+           "description":"Eat,pray,love"
+           "publishedSecret":45
+           "followers":200,
+           "following":230,
+           "createdAt":"March-20-2015"}
+  
+  "err":            
+}
+```
+
+PUT /
+
+POST /
+
+DELETE /user 
