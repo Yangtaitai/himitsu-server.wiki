@@ -25,7 +25,7 @@
 |   field  |  type  | 
 |----------|--------|
 |   _id    |ObjectId|
-|owner|ObjectId|
+|name|ObjectId|
 |content|String|
 |images|[String]|
 |referUsers|[ObjectId]|
