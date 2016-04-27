@@ -22,7 +22,7 @@ Response
 
 GET /user
 ------------
->Description: return user name,avatar,,gender
+>Description: return user name,avatar,gender
 
 Response
 ```
@@ -36,6 +36,7 @@ Response
            "followers":200,
            "following":230,
            "createdAt":"March-20-2015"},
+
           {"name":"Mang",
            "gender":"male",
            "avatar":"avatar_10"
@@ -80,8 +81,35 @@ Response
 }
 ```
 
-PUT /
+PUT / user/:id
 
-POST /
+POST /user
 
-DELETE /user 
+DELETE /user:id 
+
+
+// secret
+
+GET /secret
+------------
+>Description: return a list of secret which is isPublic == true.
+
+Response
+```
+{
+  "result": true/false
+  "data":{
+          "content":"Find Jobs",       
+          "createdAt":"2016-04-27T17:56:04.554Z",
+          "likes": [],
+          "images": []},
+         {
+          "content": "I love LOL",
+          "createdAt": "2016-04-27T17:57:04.962Z",
+          "likes": [],
+          "images": []
+         }
+  
+  "err":            
+}
+```
