@@ -138,16 +138,12 @@ Response
 
 GET /comment
 ------------
->Description: return a list of comment.
+>Description: return a list of comment and corresponding secretId.
 
 ```
 {
  "result": true,
   "data": [
-    {
-      "_id": "571e949b8f77e53a57656949",
-      "content": "I love lol too"
-    },
     {
       "_id": "572103251cda9fab76655627",
       "content": "I love it too",
