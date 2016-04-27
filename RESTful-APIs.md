@@ -135,3 +135,30 @@ Response
   "err":            
 }
 ```
+
+GET /comment
+------------
+>Description: return a list of comment.
+
+```
+{
+ "result": true,
+  "data": [
+    {
+      "_id": "571e949b8f77e53a57656949",
+      "content": "I love lol too"
+    },
+    {
+      "_id": "572103251cda9fab76655627",
+      "content": "I love it too",
+      "secret": "5720fd70b78e669e75070243"
+    },
+    {
+      "_id": "5721066dad02afa477fe142c",
+      "content": "I don't love it ",
+      "secret": "5720fd70b78e669e75070243"
+    }
+  ],
+  "err": null
+}
+```
