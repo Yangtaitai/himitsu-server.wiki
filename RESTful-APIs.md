@@ -81,18 +81,40 @@ Response
 }
 ```
 
-PUT / user/:id
 
 POST /user
+--------------
+>Description: create a user account and return all the setting (include the defaults).
+
+Response
+```
+{
+            "result": true,
+            "data": {
+            "password": "08d6c05a21512a79a1dfeb9d2a8f262f",
+            "email": "fan@sohu.com",
+            "name": "LazyCat",
+            "_id": "57210ab55c4395c778a3f284",
+            "followers": [],
+            "followings": [],
+            "publishedSecret": 0,
+            "loggedAt": "2016-04-27T18:53:41.152Z",
+            "updatedAt": "2016-04-27T18:53:41.152Z",
+            "createdAt": "2016-04-27T18:53:41.152Z",
+            "gender": "female",
+            "lastName": "baobao",
+            "firstName": "secret"
+}
+```
+
+PUT / user/:id
 
 DELETE /user:id 
 
 
-// secret
-
 GET /secret
 ------------
->Description: return a list of secret which is isPublic == true.
+>Description: return a list of secret which the isPublic attribute is set to true.
 
 Response
 ```
