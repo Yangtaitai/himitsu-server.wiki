@@ -197,7 +197,9 @@ DELETE /secret /:id
 ```
 {
    result: true    //if the secret._id is correct, delete successfully
+}
 
+{
    result: false,    // if the secret._id is incorrect
    err: "ERR_DB_ERR
 }
@@ -210,8 +212,8 @@ GET /comment
 
 ```
 {
- "result": true,
-  "data": [
+  result: true,
+  data: [
     {
       "_id": "572103251cda9fab76655627",
       "content": "I love it too",
@@ -223,6 +225,6 @@ GET /comment
       "secret": "5720fd70b78e669e75070243"
     }
   ],
-  "err": null
+  err: null
 }
 ```
