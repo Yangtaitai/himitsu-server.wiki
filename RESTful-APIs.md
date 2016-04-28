@@ -116,7 +116,11 @@ Response
 {
     result: false,    //if the user is not logged user itself
     err: "ERR_NOT_ALLOWED"
+}
+```
 
+```
+{
 
     result: true,   // if the user is itself
     data:
@@ -194,6 +198,7 @@ POST /secret
 DELETE /secret /:id
 -------------------
 >Description: delete a secret
+
 ```
 {
    result: true    //if the secret._id is correct, delete successfully
@@ -228,4 +233,5 @@ GET /comment
   ],
   err: null
 }
+
 ```
