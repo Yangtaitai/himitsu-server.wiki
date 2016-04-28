@@ -114,11 +114,11 @@ PUT / user/:id
 Response
 ```
 {
-    result: false,    //if the user is log in
+    result: false,    //if the user is not logged user itself
     err: "ERR_NOT_ALLOWED"
 
 
-    result: true,
+    result: true,   // if the user is itself
     data:
    {
     "_id": "572243a2649138088509a868",
@@ -167,6 +167,42 @@ Response
   "err":            
 }
 ```
+
+POST /secret
+------------
+>Description: user can create a secret with use._id information
+```
+{
+    result: true,
+    data: {
+    "__v": 0,
+    "content": "I love chick burger",
+    "owner": "572243a2649138088509a868",
+    "_id": "572281ebb8f5051c9291fd46",
+    "comments": [],
+    "updatedAt": "2016-04-28T21:34:35.569Z",
+    "isDelete": false,
+    "createdAt": "2016-04-28T21:34:35.569Z",
+    "forwards": [],
+    "likes": [],
+    "isPublic": true
+  },
+  err: null
+}
+```
+
+DELETE /secret /:id
+-------------------
+>Description: delete a secret
+```
+{
+   result: true    //if the secret._id is correct, delete successfully
+
+   result: false,    // if the secret._id is incorrect
+   err: "ERR_DB_ERR
+}
+```
+
 
 GET /comment
 ------------
