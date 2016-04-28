@@ -108,6 +108,38 @@ Response
 ```
 
 PUT / user/:id
+---------------
+>Descrption: update user's personal information except email and name.
+
+Response
+```
+{
+    result: false,    //if the user is log in
+    err: "ERR_NOT_ALLOWED"
+
+
+    result: true,
+    data:
+   {
+    "_id": "572243a2649138088509a868",
+    "password": "0cb988d042a7f28dd5fe2b55b3f5ac7a",
+    "email": "indeed@in.com",
+    "name": "haha",
+    "__v": 0,
+    "followers": [],
+    "followings": [],
+    "publishedSecret": 3,
+    "loggedAt": "2016-04-28T17:56:18.681Z",
+    "updatedAt": "2016-04-28T17:08:50.392Z",
+    "createdAt": "2016-04-28T17:08:50.392Z",
+    "gender": "female",
+    "lastName": "fan",
+    "firstName": "fanfanfan"
+     },
+    err: null
+}
+
+```
 
 DELETE /user:id 
 
