@@ -198,7 +198,8 @@ DELETE /secret /:id
 {
    result: true    //if the secret._id is correct, delete successfully
 }
-
+```
+```
 {
    result: false,    // if the secret._id is incorrect
    err: "ERR_DB_ERR
