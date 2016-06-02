@@ -99,6 +99,7 @@ request
            "password1":"123",
            "password2":"123"
 }
+```
 Response
 ```
 {
