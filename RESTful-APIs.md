@@ -52,6 +52,13 @@ GET /user/:userId
 --------------
 >Description: If the userId is user himself, it will return all the relevant information, otherwise return basic info.
 
+Request body
+```
+{
+     "username":"Amy"          
+}
+```
+
 Response
 ```
 {
@@ -86,8 +93,7 @@ POST /user
 --------------
 >Description: create a user account and return all the setting (include the defaults).
 
-
-request
+request body
 ```
 {
            "email":"example@abc.com",
@@ -125,6 +131,12 @@ PUT / user/:id
 ---------------
 >Descrption: update user's personal information except email and name.
 
+request body
+```
+{
+      "password":"123"    //enter password to re-edit personal information
+}
+```
 Response
 ```
 {
@@ -189,6 +201,17 @@ Response
 POST /secret
 ------------
 >Description: user can create a secret with use._id information
+
+Request body
+```
+{
+   "content":"I love chick burger",
+   "isPublic": "true",
+   "isAnonymous": "false"
+}
+```
+
+Response
 ```
 {
     result: true,
