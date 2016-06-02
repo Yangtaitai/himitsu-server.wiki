@@ -86,14 +86,27 @@ POST /user
 --------------
 >Description: create a user account and return all the setting (include the defaults).
 
+
+request
+```
+{
+           "email":"example@abc.com",
+           "firstname:"David",
+           "lastname":"Toms",
+           "username":"Cookie",
+           "gender":"male",
+           "birthdate":"05-26-2008",
+           "password1":"123",
+           "password2":"123"
+}
 Response
 ```
 {
             "result": true,
             "data": {
             "password": "08d6c05a21512a79a1dfeb9d2a8f262f",
-            "email": "fan@sohu.com",
-            "name": "LazyCat",
+            "email": "example@abc.com",
+            "name": "Cookie",
             "_id": "57210ab55c4395c778a3f284",
             "followers": [],
             "followings": [],
@@ -101,9 +114,9 @@ Response
             "loggedAt": "2016-04-27T18:53:41.152Z",
             "updatedAt": "2016-04-27T18:53:41.152Z",
             "createdAt": "2016-04-27T18:53:41.152Z",
-            "gender": "female",
-            "lastName": "baobao",
-            "firstName": "secret"
+            "gender": "male",           
+            "firstname:"David",
+            "lastname":"Toms"
 }
 ```
 
