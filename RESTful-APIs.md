@@ -6,7 +6,7 @@ Request Body
 
 ```
 {
-  "email":"",
+  "email":"secret@gmail.com",
   "password":"123"
 }
 ```
@@ -20,15 +20,15 @@ Response
 }
 ```
 
-GET /user
+GET /users
 ------------
->Description: return user name,avatar,gender
+>Description: return users name, avatar, gender
 
 Response
 ```
 {
-  "result":list of users and their basic information
-  "data":[{"name": "Amy",
+  "result":list of users and their basic public information
+  "data":[{"username": "Amy",
            "gender":"female",
            "avatar":"avatar_1"
            "description":"Eat,pray,love"
@@ -37,7 +37,7 @@ Response
            "following":230,
            "createdAt":"March-20-2015"},
 
-          {"name":"Mang",
+          {"username":"Mang",
            "gender":"male",
            "avatar":"avatar_10"
            "description":"LOL"
@@ -48,7 +48,7 @@ Response
 }
 ```
 
-GET /user/:userId
+GET /users/:userId
 --------------
 >Description: If the userId is user himself, it will return all the relevant information, otherwise return basic info.
 
@@ -63,7 +63,7 @@ Response
 ```
 {
   "result": true/false
-  "data":{"name":"Amy",        // if the userId is the user itself
+  "data":{"username":"Amy",        // if the userId is the user itself
           "gender":"female",
           "avatar":"avatar_1",
           "birthday":"03-10-1991",
@@ -75,7 +75,7 @@ Response
           "followers":200,
           "following":230} 
  
-          {"name":"Amy",       // if the userId is not user itself
+          {"username":"Amy",       // if the userId is not user itself
            "gender":"female",
            "avatar":"avatar_1"
            "description":"Eat,pray,love"
@@ -89,7 +89,7 @@ Response
 ```
 
 
-POST /user
+POST /signup
 --------------
 >Description: create a user account and return all the setting (include the defaults).
 
@@ -113,7 +113,7 @@ Response
             "data": {
             "password": "08d6c05a21512a79a1dfeb9d2a8f262f",
             "email": "example@abc.com",
-            "name": "Cookie",
+            "username": "Cookie",
             "_id": "57210ab55c4395c778a3f284",
             "followers": [],
             "followings": [],
@@ -127,7 +127,7 @@ Response
 }
 ```
 
-PUT / user/:id
+PUT / user/:userId
 ---------------
 >Descrption: update user's personal information except email and name.
 
@@ -154,7 +154,7 @@ Response
     "_id": "572243a2649138088509a868",
     "password": "0cb988d042a7f28dd5fe2b55b3f5ac7a",
     "email": "indeed@in.com",
-    "name": "haha",
+    "username": "haha",
     "__v": 0,
     "followers": [],
     "followings": [],
@@ -171,10 +171,10 @@ Response
 
 ```
 
-DELETE /user:id 
+DELETE /user:userId 
 
 
-GET /secret
+GET /secrets
 ------------
 >Description: return a list of secret which the isPublic attribute is set to true.
 
@@ -232,7 +232,7 @@ Response
 }
 ```
 
-DELETE /secret /:id
+DELETE /secrets /:secretId
 -------------------
 >Description: delete a secret
 
@@ -249,7 +249,7 @@ DELETE /secret /:id
 ```
 
 
-GET /comment
+GET /comments
 ------------
 >Description: return a list of comment and corresponding secretId.
 
