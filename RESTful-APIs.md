@@ -20,7 +20,7 @@ Response
 }
 ```
 
-GET /users
+GET /user
 ------------
 >Description: return users name, avatar, gender
 
@@ -48,7 +48,7 @@ Response
 }
 ```
 
-GET /users/:userId
+GET /user/:userId
 --------------
 >Description: If the userId is user himself, it will return all the relevant information, otherwise return basic info.
 
@@ -89,7 +89,7 @@ Response
 ```
 
 
-POST /signup
+POST /user
 --------------
 >Description: create a user account and return all the setting (include the defaults).
 
@@ -174,7 +174,7 @@ Response
 DELETE /user:userId 
 
 
-GET /secrets
+GET /secret
 ------------
 >Description: return a list of secret which the isPublic attribute is set to true.
 
@@ -232,7 +232,7 @@ Response
 }
 ```
 
-DELETE /secrets /:secretId
+DELETE /secret /:secretId
 -------------------
 >Description: delete a secret
 
@@ -249,7 +249,7 @@ DELETE /secrets /:secretId
 ```
 
 
-GET /comments
+GET /comment
 ------------
 >Description: return a list of comment and corresponding secretId.
 
