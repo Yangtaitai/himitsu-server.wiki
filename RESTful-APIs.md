@@ -48,7 +48,7 @@ Response
 }
 ```
 
-GET /user/:userId
+GET /user/:id
 --------------
 >Description: If the userId is user himself, it will return all the relevant information, otherwise return basic info.
 
@@ -127,7 +127,7 @@ Response
 }
 ```
 
-PUT / user/:userId
+PUT / user/:id
 ---------------
 >Descrption: update user's personal information except email and name.
 
@@ -171,7 +171,7 @@ Response
 
 ```
 
-DELETE /user:userId 
+DELETE /user/:id 
 
 
 GET /secret
@@ -232,7 +232,7 @@ Response
 }
 ```
 
-DELETE /secret /:secretId
+DELETE /secret /:id
 -------------------
 >Description: delete a secret
 
