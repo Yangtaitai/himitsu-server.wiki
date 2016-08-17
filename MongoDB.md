@@ -6,7 +6,7 @@
 |   _id    |ObjectId|
 |firstName| String |
 |lastName | String |
-|name|String|
+|username|String|
 |email|String|
 |password|String|
 |avatar|String|
@@ -25,7 +25,7 @@
 |   field  |  type  | 
 |----------|--------|
 |   _id    |ObjectId|
-|owner|ObjectId|
+|username|ObjectId|
 |content|String|
 |images|[String]|
 |referUsers|[ObjectId]|
